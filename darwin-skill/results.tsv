@@ -1,0 +1,6 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-05-30T15:30	baseline	shiji-jiucai-dynamic	-	62.9	baseline	-	初始评估；dim4=2 dim3=5 dim9=5 为主要短板	full_test
+2026-05-30T15:45	dca5fe6	shiji-jiucai-dynamic	62.9	70.1	keep	dim4	添加Agent执行工作流+5个🔴CHECKPOINT；dim2跟涨6→8 dim3跟涨5→6	full_test
+2026-05-30T15:55	9fb758f	shiji-jiucai-dynamic	70.1	72.5	keep	dim3	添加异常处理Fallback表（6场景三段式if-then-fallback）	full_test
+2026-05-30T16:05	1d22a69	shiji-jiucai-dynamic	72.5	73.7	keep	dim9	添加Agent使用红线（8条禁止事项清单）；Δ=1.2首次<2	full_test
+2026-05-30T16:10	f273f0f	shiji-jiucai-dynamic	73.7	74.9	keep	dim7	添加TL;DR速查导航卡；Δ=1.2连续2轮<2→HL-4触顶break	full_test
