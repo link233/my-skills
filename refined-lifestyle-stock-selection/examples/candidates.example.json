@@ -1,0 +1,358 @@
+{
+  "_note": "合成示例数据，仅用于演示 candidates.json 的字段格式与脚本行为；代码与公司名均为虚构，所有数字不得当作真实财务数据引用。真实使用时必须用 cn-markets / web-search 取数后替换。",
+  "as_of": {
+    "quote": "2026-10-28",
+    "financials": "2025年报"
+  },
+  "risk": "balanced",
+  "top": 6,
+  "candidates": [
+    {
+      "code": "600001",
+      "name": "示例A品牌",
+      "market": "A股",
+      "dimension": "货",
+      "sector": "化妆品",
+      "business": "品牌",
+      "flags": {
+        "st": false,
+        "suspended": false,
+        "listed_years": 7.0,
+        "audit_standard": true,
+        "under_investigation": false
+      },
+      "metrics": {
+        "gross_margin": 68.0,
+        "roe_3y_avg": 20.0,
+        "rev_cagr_3y": 24.0,
+        "ni_cagr_3y": 26.0,
+        "ocf_to_ni_3y": 1.1,
+        "debt_to_asset": 28.0,
+        "peg": 0.75,
+        "peg_basis": "历史口径",
+        "pe_ttm": 20.0,
+        "dividend_yield": 1.5,
+        "dividend_3y_continuous": true,
+        "overseas_rev_pct": 22.0,
+        "mkt_cap": 40000,
+        "adv20": 400,
+        "price_pctile_5y": 30.0,
+        "hk_financials_unverified": false
+      },
+      "scores": {
+        "theme_purity": 92,
+        "moat": 82,
+        "growth_quality": 80,
+        "valuation_discipline": 85
+      },
+      "source": "fixture (合成数据，仅用于脚本自测)"
+    },
+    {
+      "code": "600002",
+      "name": "示例B渠道",
+      "market": "A股",
+      "dimension": "场",
+      "sector": "量贩零食",
+      "business": "渠道",
+      "flags": {
+        "listed_years": 5.0
+      },
+      "metrics": {
+        "gross_margin": 27.0,
+        "roe_3y_avg": 18.0,
+        "rev_cagr_3y": 40.0,
+        "ni_cagr_3y": 30.0,
+        "ocf_to_ni_3y": 0.95,
+        "debt_to_asset": 55.0,
+        "peg": null,
+        "pe_ttm": 24.0,
+        "dividend_yield": 0.8,
+        "overseas_rev_pct": 1.0,
+        "mkt_cap": 15000,
+        "adv20": 180
+      },
+      "scores": {
+        "theme_purity": 70,
+        "moat": 60,
+        "growth_quality": 72,
+        "valuation_discipline": 55
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "600003",
+      "name": "示例C成熟红利",
+      "market": "A股",
+      "dimension": "人",
+      "sector": "家电",
+      "business": "品牌",
+      "flags": {
+        "listed_years": 20.0
+      },
+      "metrics": {
+        "gross_margin": 42.0,
+        "roe_3y_avg": 10.0,
+        "rev_cagr_3y": 2.0,
+        "ni_cagr_3y": 1.0,
+        "ocf_to_ni_3y": 1.3,
+        "debt_to_asset": 58.0,
+        "peg": null,
+        "pe_ttm": 12.0,
+        "dividend_yield": 4.5,
+        "dividend_3y_continuous": true,
+        "overseas_rev_pct": 35.0,
+        "mkt_cap": 200000,
+        "adv20": 900
+      },
+      "scores": {
+        "theme_purity": 78,
+        "moat": 75,
+        "growth_quality": 50,
+        "valuation_discipline": 90
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "09001",
+      "name": "示例D港股未验证",
+      "market": "港股",
+      "dimension": "货",
+      "sector": "潮玩",
+      "business": "品牌",
+      "flags": {
+        "listed_years": 6.0
+      },
+      "metrics": {
+        "gross_margin": null,
+        "roe_3y_avg": null,
+        "rev_cagr_3y": null,
+        "ni_cagr_3y": null,
+        "ocf_to_ni_3y": null,
+        "debt_to_asset": null,
+        "peg": null,
+        "pe_ttm": 30.0,
+        "dividend_yield": 0.5,
+        "mkt_cap": 90000,
+        "adv20": 500,
+        "hk_financials_unverified": true
+      },
+      "scores": {
+        "theme_purity": 95,
+        "moat": 88,
+        "growth_quality": 85,
+        "valuation_discipline": 45
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "09002",
+      "name": "示例E港股财务齐",
+      "market": "港股",
+      "dimension": "场",
+      "sector": "餐饮",
+      "business": "服务",
+      "flags": {
+        "listed_years": 9.0
+      },
+      "metrics": {
+        "gross_margin": 60.0,
+        "roe_3y_avg": 25.0,
+        "rev_cagr_3y": 18.0,
+        "ni_cagr_3y": 20.0,
+        "ocf_to_ni_3y": 1.4,
+        "debt_to_asset": 40.0,
+        "peg": 1.1,
+        "peg_basis": "一致预期",
+        "pe_ttm": 22.0,
+        "dividend_yield": 2.0,
+        "dividend_3y_continuous": true,
+        "overseas_rev_pct": 12.0,
+        "mkt_cap": 60000,
+        "adv20": 300
+      },
+      "scores": {
+        "theme_purity": 65,
+        "moat": 78,
+        "growth_quality": 76,
+        "valuation_discipline": 72
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "300004",
+      "name": "示例F观察仓",
+      "market": "A股",
+      "dimension": "人",
+      "sector": "宠物",
+      "business": "品牌",
+      "flags": {
+        "listed_years": 3.0
+      },
+      "metrics": {
+        "gross_margin": 45.0,
+        "roe_3y_avg": 13.0,
+        "rev_cagr_3y": 15.0,
+        "ni_cagr_3y": 12.0,
+        "ocf_to_ni_3y": 0.85,
+        "debt_to_asset": 35.0,
+        "peg": 1.15,
+        "peg_basis": "历史口径",
+        "pe_ttm": 18.0,
+        "dividend_yield": 1.0,
+        "overseas_rev_pct": 3.0,
+        "mkt_cap": 9000,
+        "adv20": 70
+      },
+      "scores": {
+        "theme_purity": 88,
+        "moat": 62,
+        "growth_quality": 58,
+        "valuation_discipline": 60
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "NKE",
+      "name": "美股示例",
+      "market": "美股",
+      "dimension": "货",
+      "business": "品牌",
+      "flags": {
+        "listed_years": 30.0
+      },
+      "metrics": {
+        "mkt_cap": 500000,
+        "adv20": 5000
+      },
+      "scores": {
+        "theme_purity": 90,
+        "moat": 90,
+        "growth_quality": 70,
+        "valuation_discipline": 60
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "600005",
+      "name": "示例G-ST",
+      "market": "A股",
+      "dimension": "货",
+      "business": "品牌",
+      "flags": {
+        "st": true,
+        "listed_years": 10.0
+      },
+      "metrics": {
+        "gross_margin": 50.0,
+        "roe_3y_avg": 15.0,
+        "rev_cagr_3y": 12.0,
+        "ni_cagr_3y": 12.0,
+        "ocf_to_ni_3y": 1.0,
+        "debt_to_asset": 30.0,
+        "peg": 0.9,
+        "peg_basis": "历史口径",
+        "mkt_cap": 8000,
+        "adv20": 60
+      },
+      "scores": {
+        "theme_purity": 80,
+        "moat": 70,
+        "growth_quality": 65,
+        "valuation_discipline": 70
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "600006",
+      "name": "示例H增收不增利",
+      "market": "A股",
+      "dimension": "货",
+      "business": "品牌",
+      "flags": {
+        "listed_years": 6.0
+      },
+      "metrics": {
+        "gross_margin": 55.0,
+        "roe_3y_avg": 14.0,
+        "rev_cagr_3y": 20.0,
+        "ni_cagr_3y": -8.0,
+        "ocf_to_ni_3y": 0.9,
+        "debt_to_asset": 30.0,
+        "peg": 0.6,
+        "peg_basis": "历史口径",
+        "pe_ttm": 25.0,
+        "dividend_yield": 1.0,
+        "mkt_cap": 12000,
+        "adv20": 90
+      },
+      "scores": {
+        "theme_purity": 80,
+        "moat": 60,
+        "growth_quality": 40,
+        "valuation_discipline": 65
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "830007",
+      "name": "示例I北交所",
+      "market": "A股",
+      "dimension": "货",
+      "business": "品牌",
+      "flags": {
+        "listed_years": 4.0
+      },
+      "metrics": {
+        "gross_margin": 48.0,
+        "roe_3y_avg": 16.0,
+        "rev_cagr_3y": 22.0,
+        "ni_cagr_3y": 20.0,
+        "ocf_to_ni_3y": 1.0,
+        "debt_to_asset": 25.0,
+        "peg": 0.9,
+        "peg_basis": "历史口径",
+        "mkt_cap": 6000,
+        "adv20": 25
+      },
+      "scores": {
+        "theme_purity": 80,
+        "moat": 70,
+        "growth_quality": 70,
+        "valuation_discipline": 70
+      },
+      "source": "fixture"
+    },
+    {
+      "code": "600008",
+      "name": "示例J高杠杆",
+      "market": "A股",
+      "dimension": "场",
+      "sector": "连锁零售",
+      "business": "渠道",
+      "flags": {
+        "listed_years": 5.0
+      },
+      "metrics": {
+        "gross_margin": 30.0,
+        "roe_3y_avg": 15.0,
+        "rev_cagr_3y": 18.0,
+        "ni_cagr_3y": 16.0,
+        "ocf_to_ni_3y": 1.0,
+        "debt_to_asset": 68.0,
+        "peg": 1.0,
+        "peg_basis": "一致预期",
+        "pe_ttm": 16.0,
+        "dividend_yield": 1.2,
+        "mkt_cap": 20000,
+        "adv20": 150
+      },
+      "scores": {
+        "theme_purity": 72,
+        "moat": 60,
+        "growth_quality": 66,
+        "valuation_discipline": 78
+      },
+      "source": "fixture"
+    }
+  ]
+}
